@@ -1,0 +1,16 @@
+{
+  "name": "inboxcabin",
+  "description": "Manage multiple email inboxes in one simple to use Windows desktop app",
+  "homepage": "https://inboxcabin.com",
+  "authors": ["Inbox Cabin"],
+  "copyright": "Copyright 2026, Inbox Cabin",
+  "license": "MIT",
+  "targetType": "library"
+}
+
+
+
+
+
+
+
